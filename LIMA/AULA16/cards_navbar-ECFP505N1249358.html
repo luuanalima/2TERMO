@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <title>Cartões e NavBar</title>
+</head>
+<body>
+
+    <h1>Modelo de barra de navegação 1</h1>
+    <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+        <section class="container">
+            <a href="#" class="navbar-brand">Monstros SA</a>
+        </section>
+        <section class="navbar-nav">
+            <a class="nav-link active" aria-current="page"  href="#">Inicio</a>
+            <a class="nav-link" href="#">Personagens</a>
+            <a class="nav-link" href="#">Trailers</a>
+        </section>
+    </nav>
+
+   <h1>Modelo de barra de navegação 2</h1>
+    <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+        <section class="container">
+            <a class="navbar=brand" href="#">
+                Universidade Monstros
+            </a>
+
+            <button class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuPrincipal"
+            aria-controls="menuPrincipal"
+            aria-expanded="false"
+            arial-label="Abrir navegação">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <section class="collapse navbar-collapse" id="menuPrincipal">
+            <section class="navbar-nav ms-auto">
+                <a class="nav-link active" aria-current="page" href="">Inicio</a>
+                <a class="nav-link" href="">Inicio</a>
+                <a class="nav-link" href="">Inicio</a>
+            </section>
+        </section>
+        </section>
+    </nav>
+
+
+    <h1>Cartão 1</h1>
+    <article class="card h-100">
+        <section class="card-body">
+            <h2 class="card-title h5">Sully </h2>
+            <p class="card-text">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolorum sapiente earum rerum beatae quas ratione debitis nobis dolorem distinctio qui consectetur eligendi perferendis eos ullam, unde modi expedita! Perspiciatis, veniam!</p>
+            <a href="#" class="btn btn-primary">Perfil</a>
+        </section>
+    </article>
+
+    <h1>Cartão 2</h1>
+    <section class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <article class="col">
+            <section class="card h-100">
+                <section class="card-body">
+                    <h2>Wazowski</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi saepe, cum incidunt consectetur fuga iure ea similique possimus reprehenderit, aperiam at delectus culpa ipsam fugit suscipit quod exercitationem dolore repellat?</p>
+                </section>
+            </section>
+        </article>
+    </section>
+
+    <h1>Cartão 3</h1>
+    <section class="card rounded-2" style="width: 18rem;">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9PE6fnii4aX2C9csgIwIiRZ5A_PpJ3IRbvat1tBlhtw&s=10" class="card-img-top" alt="Imagem Sully">
+        <article class="card-body">
+            <h5 class="card-title">Sully</h5>
+            <p class="card-text">Sully ....</p>
+            <a href="#" class="btn btn-primary">Ver Perfil</a>
+        </article>
+    </section>
+
+    <h1>Cartão 4</h1>
+    <section class="card round-start d-flex justify-content-center" style="width: 18rem;">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYl7DInl7GAYkKnwUAcddWutJidTzN9qnBfKFzEMeT7Q&s=10" class="card-img-top" alt="Imagem Wazowski ">
+        <article class="card-body">
+            <h5 class="card-title">Wazowski</h5>
+            <p class="card-text"> Wazowski ....</p>
+            <a href="#" class="btn btn-primary">Ver Perfil</a>
+        </article>
+    </section>
+
+    <section class="card-group">
+        <article class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2gbucscOQSaDwkoYYv7_EM6cYzrnjJO4fXBpZT-7JgQ&s=10" class="card-img-top" alt="Boo">
+            <section class="card-body">
+                <h5 class="card-title">Boo</h5>
+                <p class="card-text">Boo ...</p>
+            </section>
+            <aside class="card-footer">
+                <small class="text-body-secondary">Atualizando agora</small>
+            </aside>
+        </article>
+        <section class="card-group">
+        <article class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2gbucscOQSaDwkoYYv7_EM6cYzrnjJO4fXBpZT-7JgQ&s=10" class="card-img-top" alt="Boo">
+            <section class="card-body">
+                <h5 class="card-title">Boo</h5>
+                <p class="card-text">Boo ...</p>
+            </section>
+            <aside class="card-footer">
+                <small class="text-body-secondary">Atualizando agora</small>
+            </aside>
+        </article>
+    </section>
+    </section>
+
+
+    <section class="card border-primary bg-dark text-white mb-3" style="max-width: 18rem;">
+        <article class="card-header">Randall</article>
+        <aside class="card-body text-primary">
+            <h5 class="card-title">Randall</h5>
+            <p class="card-text">Randall</p>
+        </aside>
+    </section>
+
+    <section class="card text bg-white">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR1XFRP_zuMpefWZElZaZpSIk90CPV6wWkvn3i5p_K6Q&s=10" alt="Randall">
+        <article class="card-img-overlay">
+            <h5 class="card-title">Randall</h5>
+            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, saepe, praesentium enim eos quod beatae dolore doloremque fugit accusantium, facere neque laboriosam ab architecto ipsum ullam. Quo delectus obcaecati iure?</p>
+            <p class="card-text">Atualizado agora</p>
+        </article>
+    </section>
+
+<section id="Ex-Carousel" class="carousel slide">
+    <article class="carousel-inner">
+        <aside class="carousel-item active">
+            <img src="..." class="d-block w-100" alt="Imagem 1">
+        </aside>
+        <aside class="carousel-item ">
+            <img src="..." class="d-block w-100" alt="Imagem 1">
+        </aside>
+        <aside class="carousel-item ">
+            <img src="..." class="d-block w-100" alt="Imagem 1">
+        </aside>
+    </article>
+    <button class="carousel-control-prev" type="button" data-bs-target="#Ex-Carousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#Ex-Carousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Próximo</span>
+    </button>
+</section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+</body>
+</html>
