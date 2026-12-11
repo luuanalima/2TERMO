@@ -9,10 +9,10 @@ function carregarDados() {
     if (!fs.existsSync(lista)) return [];
     const texto = fs.readFileSync(lista, 'utf-8');
     if(!texto.trim()) return [];
-    return JSON.parse(texto);
+    return JSON.parse(texto); // Transforma  o texto em dados do JavaScript
 }
 function salvarMaquinas(maquinas) {
-    fs.writeFileSync(lista, JSON.stringify(maquinas, null, 2), 'utf-8');
+    fs.writeFileSync(lista, JSON.stringify(maquinas, null, 2), 'utf-8'); // Salva a lista atualizada no arquivo JSON
 }
 //trecho de atualização (update) ↓
 function atualizarStatus (id, novoStatus) {

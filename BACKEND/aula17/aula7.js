@@ -16,19 +16,19 @@ function salvarMaquinas(maquinas) {
 }
 
 //Ativar a trava de segurança do ID
-function atualizarMaquina(id, dadosAtualizados) {
+function atualizarMaquina(id, dadosAtualizados) { // Cria uma função para atualizar os dados de uma máquina
     const maquinas = carregarDados();
     const indice = maquinas.findIndex((m) => m.id === id);
 
     if (indice === -1) {
-        console.warn(`[AVISO] Maquina com ID ${id} nao foi encontrada.`);
+        console.warn(`[AVISO] Maquina com ID ${id} nao foi encontrada.`); // Mostra um aviso
         return false;
     }
 
     //Trava:
     if('id' in dadosAtualizados && dadosAtualizados.id !== id) {
         console.warn("[SEGURANCA] Tentativa de alterar ID bloqueada. O ID original foi  mantido.");
-        delete dadosAtualizados.id;
+        delete dadosAtualizados.id; // Remove o novo ID para manter o original
     }
     //Mesclar dados atualizados com antigos
     maquinas[indice] = {

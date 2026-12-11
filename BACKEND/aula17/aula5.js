@@ -6,10 +6,10 @@ const lista = path.join(__dirname, 'maquinas.json');
 
 function carregarDados() {
     if (!fs.existsSync(lista)) {
-        return [];
+        return []; // Retorna uma lista vazia se o arquivo não existir
     }
     const texto = fs.readFileSync(lista, 'utf-8');
-    if (!texto.trim()) {
+    if (!texto.trim()) { // Verifica se o arquivo está vazio
         return [];
     }
     return JSON.parse(texto);
@@ -25,7 +25,7 @@ function adicionarMaquinaComValidacao(novaMaquina) {
         console.error(`[Erro] Operacao cancelada: Ja existe uma maquina com o ID ${novaMaquina.id}.`)
         return false;
     }
-    maquinas.push(novaMaquina);
+    maquinas.push(novaMaquina); // Adiciona a nova máquina a lista
     salvarMaquinas(maquinas);
     console.log(`[SUCESSO] Maquina '${novaMaquina.nome}' adicionada com sucesso!`);
     return true;
